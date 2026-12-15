@@ -1,0 +1,71 @@
+{
+  "estimate": {
+    "n_train": 7995,
+    "epochs": 2,
+    "tokens_per_epoch": 495925,
+    "training_tokens": 991850,
+    "gpu_hours": [
+      0.2959189814814815,
+      0.43367592592592596
+    ],
+    "gpu_cost_usd": [
+      0.23673518518518522,
+      0.34694074074074077
+    ],
+    "together_usd": 4.0,
+    "fireworks_usd": 0.495925,
+    "tinker_4b_usd": 0.73099345,
+    "tinker_9b_usd": 1.45107655
+  },
+  "prices": {
+    "gpu_hourly_usd": {
+      "value": 0.8,
+      "basis": "ASSUMPTION: typical on-demand rate for a 24 GB-class GPU (L4/A10G) on a GPU cloud; not verified on 2026-12-15"
+    },
+    "tokens_per_sec_low": {
+      "value": 1500,
+      "basis": "ASSUMPTION: conservative LoRA training throughput for a ~4B model on a 24 GB GPU; measure on your first run"
+    },
+    "tokens_per_sec_high": {
+      "value": 6000,
+      "basis": "ASSUMPTION: optimistic throughput (Unsloth, packed short sequences); measure on your first run"
+    },
+    "fixed_overhead_min": {
+      "value": 15,
+      "basis": "ASSUMPTION: model download, loading and evaluation time"
+    },
+    "together_lora_per_mtok": {
+      "value": 0.34,
+      "basis": "COVERAGE (docs/research.md): Together LoRA from $0.34/M training tokens for Llama 3.1 8B; Qwen3.5-9B rate not verified"
+    },
+    "together_min_job_usd": {
+      "value": 4.0,
+      "basis": "COVERAGE (docs/research.md): $4 minimum per job"
+    },
+    "fireworks_lora_per_mtok": {
+      "value": 0.5,
+      "basis": "COVERAGE (docs/research.md): ~$0.50/M tokens for LoRA SFT up to 16B under managed SFT; Training API rates not verified"
+    },
+    "tinker_4b_per_mtok": {
+      "value": 0.737,
+      "basis": "PRIMARY (Tinker pricing page per docs/research.md, as of 2026-10-19): Qwen3.5-4B training"
+    },
+    "tinker_9b_per_mtok": {
+      "value": 1.463,
+      "basis": "PRIMARY (Tinker pricing page per docs/research.md, as of 2026-10-19): Qwen3.5-9B training"
+    }
+  },
+  "settings": {
+    "DATE": "2026-12-15",
+    "BASE_MODEL": "Qwen/Qwen3-4B-Instruct-2507",
+    "DATA_DIR": "demo/work/converted",
+    "EPOCHS": "2",
+    "LORA_R": "16",
+    "LR": "0.0001",
+    "MAX_SEQ_LEN": "512",
+    "MAX_NEW_TOKENS": "16",
+    "TASK": "classification",
+    "N_TRAIN": "7,995",
+    "TOGETHER_MODEL": "Qwen/Qwen3.5-9B"
+  }
+}

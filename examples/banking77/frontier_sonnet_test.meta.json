@@ -1,0 +1,17 @@
+{
+  "model_alias": "sonnet",
+  "models_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "split": "test",
+  "shots_per_label": 2,
+  "n_labels": 77,
+  "batch_size": 40,
+  "n_predictions": 1011,
+  "invalid_labels": 0,
+  "calls": 26,
+  "total_cost_usd": 1.143,
+  "prefix_chars": 14604,
+  "mean_message_chars": 58.2,
+  "system_prompt": "You classify online-banking customer messages into intent labels. Output only JSON."
+}

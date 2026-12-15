@@ -1,0 +1,17 @@
+{
+  "model": "tfidf(word 1-2, char_wb 2-5) + logistic regression (C=20)",
+  "n_train": 7995,
+  "train_seconds": 18.9,
+  "val": {
+    "n": 991,
+    "accuracy": 0.9092,
+    "latency_ms_p50": 1.304,
+    "latency_ms_p99": 2.028
+  },
+  "test": {
+    "n": 1011,
+    "accuracy": 0.8971,
+    "latency_ms_p50": 1.454,
+    "latency_ms_p99": 3.585
+  }
+}

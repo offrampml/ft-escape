@@ -1,0 +1,700 @@
+{
+  "input": "demo/work/banking77_openai_ft.jsonl",
+  "lines": 10031,
+  "schema_valid": 10027,
+  "kept": 9997,
+  "task": "classification",
+  "seed": "ft-escape",
+  "fractions": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "split_sizes": {
+    "train": 7995,
+    "val": 991,
+    "test": 1011
+  },
+  "tokens_estimate": {
+    "method": "chars/4 + 4 per message (heuristic)",
+    "min": 38,
+    "p50": 49.0,
+    "p95": 75.0,
+    "max": 616,
+    "outlier_cut": 147.0,
+    "max_tokens": 4096,
+    "train_total": 415975,
+    "train_target_total": 45205
+  },
+  "issue_counts": {
+    "bad_role": 1,
+    "contradiction": 8,
+    "duplicate": 21,
+    "invalid_json": 2,
+    "length_outlier": 1,
+    "no_final_assistant": 1,
+    "too_long": 1
+  },
+  "issues": {
+    "bad_role": [
+      {
+        "line": 9189,
+        "detail": "message 1 has unknown role 'bot'",
+        "fatal": true
+      }
+    ],
+    "contradiction": [
+      {
+        "line": 8314,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 8838,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 4584,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 5232,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 7024,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 8119,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 9418,
+        "detail": "same prompt, different target",
+        "fatal": true
+      },
+      {
+        "line": 9577,
+        "detail": "same prompt, different target",
+        "fatal": true
+      }
+    ],
+    "duplicate": [
+      {
+        "line": 7688,
+        "detail": "duplicate of line 64",
+        "fatal": true
+      },
+      {
+        "line": 7904,
+        "detail": "duplicate of line 224",
+        "fatal": true
+      },
+      {
+        "line": 406,
+        "detail": "duplicate of line 274",
+        "fatal": true
+      },
+      {
+        "line": 9619,
+        "detail": "duplicate of line 301",
+        "fatal": true
+      },
+      {
+        "line": 1188,
+        "detail": "duplicate of line 1133",
+        "fatal": true
+      },
+      {
+        "line": 8580,
+        "detail": "duplicate of line 1186",
+        "fatal": true
+      },
+      {
+        "line": 9503,
+        "detail": "duplicate of line 2145",
+        "fatal": true
+      },
+      {
+        "line": 8789,
+        "detail": "duplicate of line 2229",
+        "fatal": true
+      },
+      {
+        "line": 6990,
+        "detail": "duplicate of line 2512",
+        "fatal": true
+      },
+      {
+        "line": 4724,
+        "detail": "duplicate of line 2617",
+        "fatal": true
+      },
+      {
+        "line": 8114,
+        "detail": "duplicate of line 2848",
+        "fatal": true
+      },
+      {
+        "line": 8255,
+        "detail": "duplicate of line 3660",
+        "fatal": true
+      },
+      {
+        "line": 6957,
+        "detail": "duplicate of line 3759",
+        "fatal": true
+      },
+      {
+        "line": 9671,
+        "detail": "duplicate of line 4242",
+        "fatal": true
+      },
+      {
+        "line": 7635,
+        "detail": "duplicate of line 4672",
+        "fatal": true
+      },
+      {
+        "line": 8699,
+        "detail": "duplicate of line 4750",
+        "fatal": true
+      },
+      {
+        "line": 5463,
+        "detail": "duplicate of line 5031",
+        "fatal": true
+      },
+      {
+        "line": 6639,
+        "detail": "duplicate of line 5467",
+        "fatal": true
+      },
+      {
+        "line": 8833,
+        "detail": "duplicate of line 6791",
+        "fatal": true
+      },
+      {
+        "line": 9306,
+        "detail": "duplicate of line 7762",
+        "fatal": true
+      },
+      {
+        "line": 9720,
+        "detail": "duplicate of line 8684",
+        "fatal": true
+      }
+    ],
+    "invalid_json": [
+      {
+        "line": 3936,
+        "detail": "not valid JSON (Invalid control character at)",
+        "fatal": true
+      },
+      {
+        "line": 8935,
+        "detail": "not valid JSON (Expecting ',' delimiter)",
+        "fatal": true
+      }
+    ],
+    "length_outlier": [
+      {
+        "line": 2146,
+        "detail": "~616 tokens (outlier cut ~147)",
+        "fatal": false
+      }
+    ],
+    "no_final_assistant": [
+      {
+        "line": 9996,
+        "detail": "last message is not an assistant reply",
+        "fatal": true
+      }
+    ],
+    "too_long": [
+      {
+        "line": 6065,
+        "detail": "~5236 tokens > --max-tokens 4096",
+        "fatal": true
+      }
+    ]
+  },
+  "contradictions": [
+    {
+      "lines": [
+        64,
+        7688,
+        8314
+      ],
+      "targets": [
+        "fiat_currency_support",
+        "fiat_currency_support",
+        "visa_or_mastercard"
+      ],
+      "prompt": "Does my account have the option to hold multiple currencies?",
+      "resolution": "kept majority target"
+    },
+    {
+      "lines": [
+        274,
+        406,
+        8838
+      ],
+      "targets": [
+        "pending_top_up",
+        "pending_top_up",
+        "declined_transfer"
+      ],
+      "prompt": "I tried topping up for the first time today since I am a new customer. It doesn't appear that it's working. It has been pending for at least half an hour. Pleas",
+      "resolution": "kept majority target"
+    },
+    {
+      "lines": [
+        4584,
+        5232
+      ],
+      "targets": [
+        "unable_to_verify_identity",
+        "card_acceptance"
+      ],
+      "prompt": "I do not have the information to verify my identify.",
+      "resolution": "tie: dropped all"
+    },
+    {
+      "lines": [
+        7024,
+        8119
+      ],
+      "targets": [
+        "reverted_card_payment?",
+        "beneficiary_not_allowed"
+      ],
+      "prompt": "I did a payment but the app cancelled it.",
+      "resolution": "tie: dropped all"
+    },
+    {
+      "lines": [
+        9418,
+        9577
+      ],
+      "targets": [
+        "terminate_account",
+        "exchange_charge"
+      ],
+      "prompt": "If I exchange currencies frequently, is there a discount?",
+      "resolution": "tie: dropped all"
+    }
+  ],
+  "system_prompts": 1,
+  "tool_call_examples": 0,
+  "labels": {
+    "n_labels": 77,
+    "counts": {
+      "card_payment_fee_charged": {
+        "train": 147,
+        "val": 15,
+        "test": 25
+      },
+      "direct_debit_payment_not_recognised": {
+        "train": 140,
+        "val": 22,
+        "test": 20
+      },
+      "balance_not_updated_after_cheque_or_cash_deposit": {
+        "train": 150,
+        "val": 16,
+        "test": 15
+      },
+      "wrong_amount_of_cash_received": {
+        "train": 154,
+        "val": 14,
+        "test": 12
+      },
+      "cash_withdrawal_charge": {
+        "train": 145,
+        "val": 14,
+        "test": 18
+      },
+      "transaction_charged_twice": {
+        "train": 138,
+        "val": 21,
+        "test": 16
+      },
+      "declined_cash_withdrawal": {
+        "train": 139,
+        "val": 12,
+        "test": 22
+      },
+      "transfer_fee_charged": {
+        "train": 146,
+        "val": 15,
+        "test": 11
+      },
+      "transfer_not_received_by_recipient": {
+        "train": 131,
+        "val": 19,
+        "test": 21
+      },
+      "balance_not_updated_after_bank_transfer": {
+        "train": 141,
+        "val": 15,
+        "test": 15
+      },
+      "request_refund": {
+        "train": 136,
+        "val": 14,
+        "test": 19
+      },
+      "card_payment_not_recognised": {
+        "train": 134,
+        "val": 16,
+        "test": 18
+      },
+      "card_payment_wrong_exchange_rate": {
+        "train": 142,
+        "val": 14,
+        "test": 11
+      },
+      "extra_charge_on_statement": {
+        "train": 124,
+        "val": 26,
+        "test": 16
+      },
+      "wrong_exchange_rate_for_cash_withdrawal": {
+        "train": 135,
+        "val": 12,
+        "test": 16
+      },
+      "Refund_not_showing_up": {
+        "train": 130,
+        "val": 13,
+        "test": 19
+      },
+      "cash_withdrawal_not_recognised": {
+        "train": 133,
+        "val": 14,
+        "test": 13
+      },
+      "reverted_card_payment?": {
+        "train": 130,
+        "val": 14,
+        "test": 16
+      },
+      "activate_my_card": {
+        "train": 123,
+        "val": 19,
+        "test": 17
+      },
+      "pending_card_payment": {
+        "train": 132,
+        "val": 16,
+        "test": 11
+      },
+      "cancel_transfer": {
+        "train": 128,
+        "val": 16,
+        "test": 13
+      },
+      "beneficiary_not_allowed": {
+        "train": 126,
+        "val": 16,
+        "test": 14
+      },
+      "card_arrival": {
+        "train": 122,
+        "val": 15,
+        "test": 17
+      },
+      "declined_card_payment": {
+        "train": 121,
+        "val": 14,
+        "test": 18
+      },
+      "pending_top_up": {
+        "train": 111,
+        "val": 18,
+        "test": 20
+      },
+      "pending_transfer": {
+        "train": 111,
+        "val": 13,
+        "test": 24
+      },
+      "top_up_reverted": {
+        "train": 115,
+        "val": 12,
+        "test": 19
+      },
+      "top_up_failed": {
+        "train": 125,
+        "val": 8,
+        "test": 12
+      },
+      "pending_cash_withdrawal": {
+        "train": 125,
+        "val": 11,
+        "test": 7
+      },
+      "card_linking": {
+        "train": 104,
+        "val": 16,
+        "test": 19
+      },
+      "failed_transfer": {
+        "train": 106,
+        "val": 20,
+        "test": 11
+      },
+      "visa_or_mastercard": {
+        "train": 104,
+        "val": 22,
+        "test": 9
+      },
+      "declined_transfer": {
+        "train": 109,
+        "val": 10,
+        "test": 14
+      },
+      "country_support": {
+        "train": 104,
+        "val": 11,
+        "test": 14
+      },
+      "getting_spare_card": {
+        "train": 105,
+        "val": 13,
+        "test": 11
+      },
+      "card_about_to_expire": {
+        "train": 100,
+        "val": 12,
+        "test": 17
+      },
+      "supported_cards_and_currencies": {
+        "train": 97,
+        "val": 15,
+        "test": 17
+      },
+      "transfer_timing": {
+        "train": 109,
+        "val": 11,
+        "test": 8
+      },
+      "automatic_top_up": {
+        "train": 91,
+        "val": 20,
+        "test": 16
+      },
+      "verify_top_up": {
+        "train": 98,
+        "val": 16,
+        "test": 12
+      },
+      "apple_pay_or_google_pay": {
+        "train": 101,
+        "val": 9,
+        "test": 16
+      },
+      "fiat_currency_support": {
+        "train": 95,
+        "val": 20,
+        "test": 11
+      },
+      "lost_or_stolen_phone": {
+        "train": 94,
+        "val": 12,
+        "test": 15
+      },
+      "change_pin": {
+        "train": 98,
+        "val": 9,
+        "test": 14
+      },
+      "why_verify_identity": {
+        "train": 98,
+        "val": 12,
+        "test": 11
+      },
+      "disposable_card_limits": {
+        "train": 104,
+        "val": 9,
+        "test": 8
+      },
+      "edit_personal_details": {
+        "train": 95,
+        "val": 15,
+        "test": 11
+      },
+      "order_physical_card": {
+        "train": 100,
+        "val": 8,
+        "test": 12
+      },
+      "exchange_charge": {
+        "train": 94,
+        "val": 15,
+        "test": 11
+      },
+      "exchange_via_app": {
+        "train": 95,
+        "val": 9,
+        "test": 14
+      },
+      "top_up_by_card_charge": {
+        "train": 90,
+        "val": 15,
+        "test": 9
+      },
+      "pin_blocked": {
+        "train": 89,
+        "val": 10,
+        "test": 15
+      },
+      "top_up_by_cash_or_cheque": {
+        "train": 89,
+        "val": 11,
+        "test": 14
+      },
+      "transfer_into_account": {
+        "train": 85,
+        "val": 13,
+        "test": 15
+      },
+      "verify_source_of_funds": {
+        "train": 94,
+        "val": 9,
+        "test": 10
+      },
+      "card_delivery_estimate": {
+        "train": 90,
+        "val": 8,
+        "test": 14
+      },
+      "exchange_rate": {
+        "train": 89,
+        "val": 13,
+        "test": 10
+      },
+      "top_up_by_bank_transfer_charge": {
+        "train": 86,
+        "val": 11,
+        "test": 14
+      },
+      "card_not_working": {
+        "train": 90,
+        "val": 10,
+        "test": 11
+      },
+      "age_limit": {
+        "train": 90,
+        "val": 12,
+        "test": 8
+      },
+      "terminate_account": {
+        "train": 89,
+        "val": 7,
+        "test": 12
+      },
+      "get_physical_card": {
+        "train": 81,
+        "val": 13,
+        "test": 12
+      },
+      "passcode_forgotten": {
+        "train": 89,
+        "val": 8,
+        "test": 8
+      },
+      "verify_my_identity": {
+        "train": 84,
+        "val": 9,
+        "test": 11
+      },
+      "topping_up_by_card": {
+        "train": 80,
+        "val": 13,
+        "test": 10
+      },
+      "unable_to_verify_identity": {
+        "train": 76,
+        "val": 16,
+        "test": 9
+      },
+      "getting_virtual_card": {
+        "train": 75,
+        "val": 11,
+        "test": 12
+      },
+      "get_disposable_virtual_card": {
+        "train": 81,
+        "val": 6,
+        "test": 10
+      },
+      "top_up_limits": {
+        "train": 80,
+        "val": 11,
+        "test": 6
+      },
+      "receiving_money": {
+        "train": 75,
+        "val": 13,
+        "test": 7
+      },
+      "compromised_card": {
+        "train": 66,
+        "val": 8,
+        "test": 12
+      },
+      "atm_support": {
+        "train": 74,
+        "val": 6,
+        "test": 6
+      },
+      "lost_or_stolen_card": {
+        "train": 64,
+        "val": 10,
+        "test": 8
+      },
+      "card_swallowed": {
+        "train": 49,
+        "val": 6,
+        "test": 6
+      },
+      "card_acceptance": {
+        "train": 44,
+        "val": 7,
+        "test": 8
+      },
+      "virtual_card_not_working": {
+        "train": 33,
+        "val": 3,
+        "test": 5
+      },
+      "contactless_not_working": {
+        "train": 28,
+        "val": 4,
+        "test": 3
+      }
+    },
+    "imbalance_ratio": 5.3428571428571425,
+    "rare": [],
+    "unseen_in_train": []
+  },
+  "exports": {
+    "hf/train.jsonl": 7995,
+    "together/train.jsonl": 7995,
+    "together/train.skipped": 0,
+    "fireworks/train.jsonl": 7995,
+    "hf/val.jsonl": 991,
+    "together/val.jsonl": 991,
+    "together/val.skipped": 0,
+    "fireworks/val.jsonl": 991
+  }
+}

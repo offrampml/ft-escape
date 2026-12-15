@@ -1,0 +1,8 @@
+{
+  "frontier_cost_per_call": 4.59225e-05,
+  "frontier_basis": "Claude Haiku 5.5 list prices (platform.claude.com pricing page, fetched 2026-12-15): ~3,672-token few-shot prefix as a prompt-cache hit at $0.01/MTok + ~52 fresh input tokens at $0.1/MTok + 8 output tokens at $0.5/MTok (token counts = chars/4 estimate). Without prompt caching: $376 per 1M calls",
+  "small_cost_per_call": 2.0194444444444446e-08,
+  "small_basis": "demo model (TF-IDF + logistic regression): measured median 1.45 ms CPU per request x ASSUMED $0.05/vCPU-hour. A GPU-served 1-9B model costs more; see the sensitivity table",
+  "frontier_latency_ms": 574.5,
+  "latency_basis": "frontier: median duration_api_ms of 6 single-message `claude -p --model haiku` calls (upper bound: the CLI adds its own context)"
+}

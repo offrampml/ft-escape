@@ -1,0 +1,1361 @@
+{
+  "task": "classification",
+  "names": [
+    "sonnet",
+    "small"
+  ],
+  "coverage": {
+    "reference": 1011,
+    "candidate": 1011,
+    "gold": 1011,
+    "compared": 1011
+  },
+  "summary": {
+    "agreement": [
+      0.8031651829871415,
+      0.7774480712166172,
+      0.8288822947576657
+    ],
+    "sonnet_accuracy": [
+      0.8140454995054401,
+      0.7903066271018794,
+      0.837784371909001
+    ],
+    "small_accuracy": [
+      0.897131552917903,
+      0.8773491592482691,
+      0.9159248269040554
+    ],
+    "sonnet_macro_f1": [
+      0.8149082063487578,
+      0.7858242386275178,
+      0.8326911083133166
+    ],
+    "small_macro_f1": [
+      0.8974702698838861,
+      0.8738884921026451,
+      0.9123387802074129
+    ],
+    "diff_macro_f1": [
+      0.0825620635351283,
+      0.06021287548079172,
+      0.10632064915872697
+    ]
+  },
+  "primary": "accuracy",
+  "verdict": {
+    "test": "non-inferiority",
+    "metric": "accuracy",
+    "diff": [
+      0.0830860534124629,
+      0.05934718100890208,
+      0.10487141444114736
+    ],
+    "pass": true,
+    "text": "small is non-inferior to sonnet on accuracy: the 95% CI of the difference (+5.9% to +10.5%) stays above -1.0%."
+  },
+  "slices": [
+    {
+      "key": "label",
+      "rows": [
+        {
+          "value": "transfer_timing",
+          "n": 8,
+          "agreement": 0.75,
+          "sonnet": 0.75,
+          "small": 0.5,
+          "diff": [
+            -0.25,
+            -0.5656249999999998,
+            0.0
+          ]
+        },
+        {
+          "value": "top_up_by_card_charge",
+          "n": 9,
+          "agreement": 0.7777777777777778,
+          "sonnet": 1.0,
+          "small": 0.7777777777777778,
+          "diff": [
+            -0.2222222222222222,
+            -0.5555555555555556,
+            0.0
+          ]
+        },
+        {
+          "value": "why_verify_identity",
+          "n": 11,
+          "agreement": 0.5454545454545454,
+          "sonnet": 0.8181818181818182,
+          "small": 0.6363636363636364,
+          "diff": [
+            -0.18181818181818182,
+            -0.5022727272727271,
+            0.18181818181818182
+          ]
+        },
+        {
+          "value": "verify_my_identity",
+          "n": 11,
+          "agreement": 0.7272727272727273,
+          "sonnet": 0.9090909090909091,
+          "small": 0.7272727272727273,
+          "diff": [
+            -0.18181818181818182,
+            -0.45454545454545453,
+            0.0
+          ]
+        },
+        {
+          "value": "order_physical_card",
+          "n": 12,
+          "agreement": 0.75,
+          "sonnet": 0.9166666666666666,
+          "small": 0.75,
+          "diff": [
+            -0.16666666666666666,
+            -0.4166666666666667,
+            0.0
+          ]
+        },
+        {
+          "value": "card_swallowed",
+          "n": 6,
+          "agreement": 0.8333333333333334,
+          "sonnet": 1.0,
+          "small": 0.8333333333333334,
+          "diff": [
+            -0.16666666666666666,
+            -0.5,
+            0.0
+          ]
+        },
+        {
+          "value": "exchange_charge",
+          "n": 11,
+          "agreement": 0.9090909090909091,
+          "sonnet": 1.0,
+          "small": 0.9090909090909091,
+          "diff": [
+            -0.09090909090909091,
+            -0.2727272727272727,
+            0.0
+          ]
+        },
+        {
+          "value": "top_up_failed",
+          "n": 12,
+          "agreement": 0.6666666666666666,
+          "sonnet": 0.8333333333333334,
+          "small": 0.75,
+          "diff": [
+            -0.08333333333333333,
+            -0.3333333333333333,
+            0.16666666666666666
+          ]
+        },
+        {
+          "value": "top_up_by_cash_or_cheque",
+          "n": 14,
+          "agreement": 0.7857142857142857,
+          "sonnet": 0.8571428571428571,
+          "small": 0.7857142857142857,
+          "diff": [
+            -0.07142857142857142,
+            -0.2857142857142857,
+            0.14285714285714285
+          ]
+        },
+        {
+          "value": "extra_charge_on_statement",
+          "n": 16,
+          "agreement": 0.9375,
+          "sonnet": 1.0,
+          "small": 0.9375,
+          "diff": [
+            -0.0625,
+            -0.1875,
+            0.0
+          ]
+        },
+        {
+          "value": "card_arrival",
+          "n": 17,
+          "agreement": 0.9411764705882353,
+          "sonnet": 1.0,
+          "small": 0.9411764705882353,
+          "diff": [
+            -0.058823529411764705,
+            -0.17647058823529413,
+            0.0
+          ]
+        },
+        {
+          "value": "pending_top_up",
+          "n": 20,
+          "agreement": 0.6,
+          "sonnet": 0.75,
+          "small": 0.7,
+          "diff": [
+            -0.05,
+            -0.35,
+            0.2
+          ]
+        },
+        {
+          "value": "card_payment_fee_charged",
+          "n": 25,
+          "agreement": 0.92,
+          "sonnet": 0.96,
+          "small": 0.96,
+          "diff": [
+            0.0,
+            -0.12,
+            0.12
+          ]
+        },
+        {
+          "value": "cash_withdrawal_charge",
+          "n": 18,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "automatic_top_up",
+          "n": 16,
+          "agreement": 0.9375,
+          "sonnet": 0.9375,
+          "small": 0.9375,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "apple_pay_or_google_pay",
+          "n": 16,
+          "agreement": 1.0,
+          "sonnet": 0.9375,
+          "small": 0.9375,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "transaction_charged_twice",
+          "n": 16,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "reverted_card_payment?",
+          "n": 16,
+          "agreement": 0.8125,
+          "sonnet": 0.875,
+          "small": 0.875,
+          "diff": [
+            0.0,
+            -0.1875,
+            0.125
+          ]
+        },
+        {
+          "value": "lost_or_stolen_phone",
+          "n": 15,
+          "agreement": 1.0,
+          "sonnet": 0.9333333333333333,
+          "small": 0.9333333333333333,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "exchange_via_app",
+          "n": 14,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "change_pin",
+          "n": 14,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "country_support",
+          "n": 14,
+          "agreement": 0.8571428571428571,
+          "sonnet": 0.9285714285714286,
+          "small": 0.9285714285714286,
+          "diff": [
+            0.0,
+            -0.21428571428571427,
+            0.21428571428571427
+          ]
+        },
+        {
+          "value": "verify_top_up",
+          "n": 12,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "compromised_card",
+          "n": 12,
+          "agreement": 0.6666666666666666,
+          "sonnet": 0.8333333333333334,
+          "small": 0.8333333333333334,
+          "diff": [
+            0.0,
+            -0.3333333333333333,
+            0.25
+          ]
+        },
+        {
+          "value": "terminate_account",
+          "n": 12,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "wrong_amount_of_cash_received",
+          "n": 12,
+          "agreement": 1.0,
+          "sonnet": 0.9166666666666666,
+          "small": 0.9166666666666666,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "failed_transfer",
+          "n": 11,
+          "agreement": 0.7272727272727273,
+          "sonnet": 0.8181818181818182,
+          "small": 0.8181818181818182,
+          "diff": [
+            0.0,
+            -0.2727272727272727,
+            0.2727272727272727
+          ]
+        },
+        {
+          "value": "edit_personal_details",
+          "n": 11,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "fiat_currency_support",
+          "n": 11,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "getting_spare_card",
+          "n": 11,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "exchange_rate",
+          "n": 10,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "visa_or_mastercard",
+          "n": 9,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "unable_to_verify_identity",
+          "n": 9,
+          "agreement": 0.5555555555555556,
+          "sonnet": 0.7777777777777778,
+          "small": 0.7777777777777778,
+          "diff": [
+            0.0,
+            -0.4444444444444444,
+            0.4444444444444444
+          ]
+        },
+        {
+          "value": "disposable_card_limits",
+          "n": 8,
+          "agreement": 1.0,
+          "sonnet": 0.875,
+          "small": 0.875,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "card_acceptance",
+          "n": 8,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "passcode_forgotten",
+          "n": 8,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "pending_cash_withdrawal",
+          "n": 7,
+          "agreement": 0.8571428571428571,
+          "sonnet": 0.8571428571428571,
+          "small": 0.8571428571428571,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "atm_support",
+          "n": 6,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "top_up_limits",
+          "n": 6,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "virtual_card_not_working",
+          "n": 5,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "contactless_not_working",
+          "n": 3,
+          "agreement": 1.0,
+          "sonnet": 1.0,
+          "small": 1.0,
+          "diff": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "value": "declined_cash_withdrawal",
+          "n": 22,
+          "agreement": 0.7727272727272727,
+          "sonnet": 0.8181818181818182,
+          "small": 0.8636363636363636,
+          "diff": [
+            0.045454545454545456,
+            -0.13636363636363635,
+            0.22727272727272727
+          ]
+        },
+        {
+          "value": "request_refund",
+          "n": 19,
+          "agreement": 0.8947368421052632,
+          "sonnet": 0.8421052631578947,
+          "small": 0.8947368421052632,
+          "diff": [
+            0.05263157894736842,
+            0.0,
+            0.15789473684210525
+          ]
+        },
+        {
+          "value": "card_payment_not_recognised",
+          "n": 18,
+          "agreement": 0.8333333333333334,
+          "sonnet": 0.8888888888888888,
+          "small": 0.9444444444444444,
+          "diff": [
+            0.05555555555555555,
+            -0.1111111111111111,
+            0.2513888888888876
+          ]
+        },
+        {
+          "value": "activate_my_card",
+          "n": 17,
+          "agreement": 0.9411764705882353,
+          "sonnet": 0.8823529411764706,
+          "small": 0.9411764705882353,
+          "diff": [
+            0.058823529411764705,
+            0.0,
+            0.17647058823529413
+          ]
+        },
+        {
+          "value": "wrong_exchange_rate_for_cash_withdrawal",
+          "n": 16,
+          "agreement": 0.875,
+          "sonnet": 0.625,
+          "small": 0.6875,
+          "diff": [
+            0.0625,
+            0.0,
+            0.1875
+          ]
+        },
+        {
+          "value": "balance_not_updated_after_cheque_or_cash_deposit",
+          "n": 15,
+          "agreement": 0.9333333333333333,
+          "sonnet": 0.9333333333333333,
+          "small": 1.0,
+          "diff": [
+            0.06666666666666667,
+            0.0,
+            0.2
+          ]
+        },
+        {
+          "value": "pending_card_payment",
+          "n": 11,
+          "agreement": 0.9090909090909091,
+          "sonnet": 0.8181818181818182,
+          "small": 0.9090909090909091,
+          "diff": [
+            0.09090909090909091,
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        {
+          "value": "card_not_working",
+          "n": 11,
+          "agreement": 0.8181818181818182,
+          "sonnet": 0.7272727272727273,
+          "small": 0.8181818181818182,
+          "diff": [
+            0.09090909090909091,
+            0.0,
+            0.2727272727272727
+          ]
+        },
+        {
+          "value": "verify_source_of_funds",
+          "n": 10,
+          "agreement": 0.9,
+          "sonnet": 0.9,
+          "small": 1.0,
+          "diff": [
+            0.1,
+            0.0,
+            0.3
+          ]
+        },
+        {
+          "value": "declined_card_payment",
+          "n": 18,
+          "agreement": 0.6666666666666666,
+          "sonnet": 0.7777777777777778,
+          "small": 0.8888888888888888,
+          "diff": [
+            0.1111111111111111,
+            -0.1111111111111111,
+            0.3624999999999987
+          ]
+        },
+        {
+          "value": "card_about_to_expire",
+          "n": 17,
+          "agreement": 0.8823529411764706,
+          "sonnet": 0.8235294117647058,
+          "small": 0.9411764705882353,
+          "diff": [
+            0.11764705882352941,
+            0.0,
+            0.29411764705882354
+          ]
+        },
+        {
+          "value": "pending_transfer",
+          "n": 24,
+          "agreement": 0.75,
+          "sonnet": 0.5,
+          "small": 0.625,
+          "diff": [
+            0.125,
+            0.0,
+            0.2916666666666667
+          ]
+        },
+        {
+          "value": "lost_or_stolen_card",
+          "n": 8,
+          "agreement": 0.875,
+          "sonnet": 0.875,
+          "small": 1.0,
+          "diff": [
+            0.125,
+            0.0,
+            0.375
+          ]
+        },
+        {
+          "value": "age_limit",
+          "n": 8,
+          "agreement": 0.875,
+          "sonnet": 0.75,
+          "small": 0.875,
+          "diff": [
+            0.125,
+            0.0,
+            0.375
+          ]
+        },
+        {
+          "value": "card_delivery_estimate",
+          "n": 14,
+          "agreement": 0.7142857142857143,
+          "sonnet": 0.7857142857142857,
+          "small": 0.9285714285714286,
+          "diff": [
+            0.14285714285714285,
+            -0.14285714285714285,
+            0.42857142857142855
+          ]
+        },
+        {
+          "value": "cancel_transfer",
+          "n": 13,
+          "agreement": 0.8461538461538461,
+          "sonnet": 0.8461538461538461,
+          "small": 1.0,
+          "diff": [
+            0.15384615384615385,
+            0.0,
+            0.38461538461538464
+          ]
+        },
+        {
+          "value": "Refund_not_showing_up",
+          "n": 19,
+          "agreement": 0.8421052631578947,
+          "sonnet": 0.8421052631578947,
+          "small": 1.0,
+          "diff": [
+            0.15789473684210525,
+            0.025000000000000074,
+            0.3157894736842105
+          ]
+        },
+        {
+          "value": "get_physical_card",
+          "n": 12,
+          "agreement": 0.8333333333333334,
+          "sonnet": 0.8333333333333334,
+          "small": 1.0,
+          "diff": [
+            0.16666666666666666,
+            0.0,
+            0.4166666666666667
+          ]
+        },
+        {
+          "value": "supported_cards_and_currencies",
+          "n": 17,
+          "agreement": 0.8235294117647058,
+          "sonnet": 0.8235294117647058,
+          "small": 1.0,
+          "diff": [
+            0.17647058823529413,
+            0.0,
+            0.35294117647058826
+          ]
+        },
+        {
+          "value": "transfer_fee_charged",
+          "n": 11,
+          "agreement": 0.45454545454545453,
+          "sonnet": 0.45454545454545453,
+          "small": 0.6363636363636364,
+          "diff": [
+            0.18181818181818182,
+            -0.18181818181818182,
+            0.5454545454545454
+          ]
+        },
+        {
+          "value": "transfer_not_received_by_recipient",
+          "n": 21,
+          "agreement": 0.6190476190476191,
+          "sonnet": 0.6666666666666666,
+          "small": 0.8571428571428571,
+          "diff": [
+            0.19047619047619047,
+            -0.047619047619047616,
+            0.42857142857142855
+          ]
+        },
+        {
+          "value": "pin_blocked",
+          "n": 15,
+          "agreement": 0.8,
+          "sonnet": 0.8,
+          "small": 1.0,
+          "diff": [
+            0.2,
+            0.0,
+            0.4
+          ]
+        },
+        {
+          "value": "transfer_into_account",
+          "n": 15,
+          "agreement": 0.6666666666666666,
+          "sonnet": 0.6666666666666666,
+          "small": 0.8666666666666667,
+          "diff": [
+            0.2,
+            0.0,
+            0.4
+          ]
+        },
+        {
+          "value": "card_linking",
+          "n": 19,
+          "agreement": 0.7894736842105263,
+          "sonnet": 0.7894736842105263,
+          "small": 1.0,
+          "diff": [
+            0.21052631578947367,
+            0.05263157894736842,
+            0.42105263157894735
+          ]
+        },
+        {
+          "value": "top_up_reverted",
+          "n": 19,
+          "agreement": 0.5263157894736842,
+          "sonnet": 0.5789473684210527,
+          "small": 0.7894736842105263,
+          "diff": [
+            0.21052631578947367,
+            -0.027631578947368344,
+            0.42105263157894735
+          ]
+        },
+        {
+          "value": "declined_transfer",
+          "n": 14,
+          "agreement": 0.7142857142857143,
+          "sonnet": 0.5714285714285714,
+          "small": 0.7857142857142857,
+          "diff": [
+            0.21428571428571427,
+            0.0,
+            0.42857142857142855
+          ]
+        },
+        {
+          "value": "cash_withdrawal_not_recognised",
+          "n": 13,
+          "agreement": 0.7692307692307693,
+          "sonnet": 0.6923076923076923,
+          "small": 0.9230769230769231,
+          "diff": [
+            0.23076923076923078,
+            0.0,
+            0.46153846153846156
+          ]
+        },
+        {
+          "value": "getting_virtual_card",
+          "n": 12,
+          "agreement": 0.75,
+          "sonnet": 0.75,
+          "small": 1.0,
+          "diff": [
+            0.25,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "value": "direct_debit_payment_not_recognised",
+          "n": 20,
+          "agreement": 0.6,
+          "sonnet": 0.6,
+          "small": 0.9,
+          "diff": [
+            0.3,
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "value": "get_disposable_virtual_card",
+          "n": 10,
+          "agreement": 0.7,
+          "sonnet": 0.7,
+          "small": 1.0,
+          "diff": [
+            0.3,
+            0.1,
+            0.6
+          ]
+        },
+        {
+          "value": "balance_not_updated_after_bank_transfer",
+          "n": 15,
+          "agreement": 0.5333333333333333,
+          "sonnet": 0.5333333333333333,
+          "small": 0.8666666666666667,
+          "diff": [
+            0.3333333333333333,
+            0.06666666666666667,
+            0.6
+          ]
+        },
+        {
+          "value": "top_up_by_bank_transfer_charge",
+          "n": 14,
+          "agreement": 0.6428571428571429,
+          "sonnet": 0.6428571428571429,
+          "small": 1.0,
+          "diff": [
+            0.35714285714285715,
+            0.10535714285714295,
+            0.6428571428571429
+          ]
+        },
+        {
+          "value": "card_payment_wrong_exchange_rate",
+          "n": 11,
+          "agreement": 0.5454545454545454,
+          "sonnet": 0.5454545454545454,
+          "small": 0.9090909090909091,
+          "diff": [
+            0.36363636363636365,
+            0.09090909090909091,
+            0.6363636363636364
+          ]
+        },
+        {
+          "value": "beneficiary_not_allowed",
+          "n": 14,
+          "agreement": 0.21428571428571427,
+          "sonnet": 0.21428571428571427,
+          "small": 0.7142857142857143,
+          "diff": [
+            0.5,
+            0.2857142857142857,
+            0.7142857142857143
+          ]
+        },
+        {
+          "value": "receiving_money",
+          "n": 7,
+          "agreement": 0.2857142857142857,
+          "sonnet": 0.2857142857142857,
+          "small": 0.8571428571428571,
+          "diff": [
+            0.5714285714285714,
+            0.14285714285714285,
+            1.0
+          ]
+        },
+        {
+          "value": "topping_up_by_card",
+          "n": 10,
+          "agreement": 0.2,
+          "sonnet": 0.2,
+          "small": 1.0,
+          "diff": [
+            0.8,
+            0.5,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "key": "length",
+      "rows": [
+        {
+          "value": "short (<= 40 chars)",
+          "n": 357,
+          "agreement": 0.8235294117647058,
+          "sonnet": 0.8431372549019608,
+          "small": 0.8795518207282913,
+          "diff": [
+            0.036414565826330535,
+            0.0,
+            0.07563025210084033
+          ]
+        },
+        {
+          "value": "medium (<= 56 chars)",
+          "n": 327,
+          "agreement": 0.8226299694189603,
+          "sonnet": 0.8318042813455657,
+          "small": 0.9051987767584098,
+          "diff": [
+            0.07339449541284404,
+            0.03363914373088685,
+            0.11475535168195712
+          ]
+        },
+        {
+          "value": "long (> 56 chars)",
+          "n": 327,
+          "agreement": 0.7614678899082569,
+          "sonnet": 0.764525993883792,
+          "small": 0.908256880733945,
+          "diff": [
+            0.1437308868501529,
+            0.09785932721712538,
+            0.19571865443425077
+          ]
+        }
+      ]
+    }
+  ],
+  "disagreements": {
+    "pairs": [
+      {
+        "reference": "transfer_timing",
+        "candidate": "balance_not_updated_after_bank_transfer",
+        "count": 7
+      },
+      {
+        "reference": "top_up_failed",
+        "candidate": "pending_top_up",
+        "count": 6
+      },
+      {
+        "reference": "top_up_failed",
+        "candidate": "top_up_reverted",
+        "count": 5
+      },
+      {
+        "reference": "transfer_timing",
+        "candidate": "transfer_not_received_by_recipient",
+        "count": 5
+      },
+      {
+        "reference": "compromised_card",
+        "candidate": "cash_withdrawal_not_recognised",
+        "count": 4
+      },
+      {
+        "reference": "card_not_working",
+        "candidate": "declined_card_payment",
+        "count": 4
+      },
+      {
+        "reference": "declined_card_payment",
+        "candidate": "declined_transfer",
+        "count": 4
+      },
+      {
+        "reference": "pending_top_up",
+        "candidate": "topping_up_by_card",
+        "count": 4
+      },
+      {
+        "reference": "fiat_currency_support",
+        "candidate": "receiving_money",
+        "count": 4
+      },
+      {
+        "reference": "failed_transfer",
+        "candidate": "beneficiary_not_allowed",
+        "count": 4
+      },
+      {
+        "reference": "card_payment_not_recognised",
+        "candidate": "direct_debit_payment_not_recognised",
+        "count": 4
+      },
+      {
+        "reference": "compromised_card",
+        "candidate": "card_payment_not_recognised",
+        "count": 3
+      },
+      {
+        "reference": "card_arrival",
+        "candidate": "getting_virtual_card",
+        "count": 3
+      },
+      {
+        "reference": "exchange_rate",
+        "candidate": "card_payment_wrong_exchange_rate",
+        "count": 3
+      },
+      {
+        "reference": "transfer_into_account",
+        "candidate": "balance_not_updated_after_bank_transfer",
+        "count": 3
+      }
+    ],
+    "examples": [
+      {
+        "id": "004fd7aa89565aa3",
+        "input": "hey, I think someone stole my card numbers. There is a purchase showing up on my app from a store pretty far away from me.. I really need that money back to pay my rent.",
+        "gold": "direct_debit_payment_not_recognised",
+        "reference": "compromised_card",
+        "candidate": "cash_withdrawal_not_recognised",
+        "right": "both wrong"
+      },
+      {
+        "id": "017ed8cc27762a71",
+        "input": "My card did not work at store.",
+        "gold": "declined_card_payment",
+        "reference": "card_not_working",
+        "candidate": "declined_card_payment",
+        "right": "candidate"
+      },
+      {
+        "id": "0261b8929c20e05e",
+        "input": "I have tried 5 times at this point to complete a transfer that's simply standard. What appears to be the problem? Is your system messed up?",
+        "gold": "failed_transfer",
+        "reference": "declined_transfer",
+        "candidate": "failed_transfer",
+        "right": "candidate"
+      },
+      {
+        "id": "036183468ef85347",
+        "input": "I made a transfer and according to the receiver \"they haven't received the right amount\" Its lesser than it should be.Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be do",
+        "gold": "transfer_fee_charged",
+        "reference": "transfer_not_received_by_recipient",
+        "candidate": "transfer_fee_charged",
+        "right": "candidate"
+      },
+      {
+        "id": "03655b71cd8cc6ae",
+        "input": "Why can't I topup my account?",
+        "gold": "top_up_failed",
+        "reference": "top_up_failed",
+        "candidate": "top_up_reverted",
+        "right": "reference"
+      },
+      {
+        "id": "0385087e990d8b40",
+        "input": "How long does a transfer from a UK account take? I just made one and it doesn't seem to be working, wondering if everything is okay",
+        "gold": "balance_not_updated_after_bank_transfer",
+        "reference": "transfer_timing",
+        "candidate": "balance_not_updated_after_bank_transfer",
+        "right": "candidate"
+      },
+      {
+        "id": "040c056a8a5f170b",
+        "input": "I think my account has been hacked there are charges on there I don't recognize.",
+        "gold": "compromised_card",
+        "reference": "compromised_card",
+        "candidate": "card_payment_not_recognised",
+        "right": "reference"
+      },
+      {
+        "id": "065e3770f7a0eb83",
+        "input": "why hasn't my virtual card arrived?",
+        "gold": "getting_virtual_card",
+        "reference": "card_arrival",
+        "candidate": "getting_virtual_card",
+        "right": "candidate"
+      },
+      {
+        "id": "08098029a7930123",
+        "input": "I need my card immediately.",
+        "gold": "card_delivery_estimate",
+        "reference": "card_delivery_estimate",
+        "candidate": "lost_or_stolen_card",
+        "right": "reference"
+      },
+      {
+        "id": "132265d104528a6e",
+        "input": "I think there may be something wrong with my card. I have never had issues with withdraws before, but this morning on the way to work it was suddenly declined.",
+        "gold": "declined_cash_withdrawal",
+        "reference": "declined_card_payment",
+        "candidate": "declined_cash_withdrawal",
+        "right": "candidate"
+      },
+      {
+        "id": "13693f6ca91ff3c7",
+        "input": "Are bank transfers immediate?",
+        "gold": "balance_not_updated_after_bank_transfer",
+        "reference": "transfer_timing",
+        "candidate": "balance_not_updated_after_bank_transfer",
+        "right": "candidate"
+      },
+      {
+        "id": "139a6be30ca9eb64",
+        "input": "How can I top up my account by bank transfer?",
+        "gold": "transfer_into_account",
+        "reference": "top_up_by_bank_transfer_charge",
+        "candidate": "transfer_into_account",
+        "right": "candidate"
+      },
+      {
+        "id": "13b51dbd45a4f8f4",
+        "input": "My transfer is quite urgent, and finally worked out, but I've been waiting for it for quite some time. Can you tell me how long to expect to wait for it?",
+        "gold": "pending_transfer",
+        "reference": "transfer_timing",
+        "candidate": "pending_transfer",
+        "right": "candidate"
+      },
+      {
+        "id": "15f19876df33cb36",
+        "input": "I'm looking for a machine of yours that will provide me cash from my home country. I went on holiday and don't have any cash on me. Will your machine charge me extra to do this?",
+        "gold": "wrong_exchange_rate_for_cash_withdrawal",
+        "reference": "atm_support",
+        "candidate": "wrong_exchange_rate_for_cash_withdrawal",
+        "right": "candidate"
+      },
+      {
+        "id": "18661e6bbf703c16",
+        "input": "How long does it take for transfers to be approved?  I sent funds to my girlfriend, and she says that she has not seen any approved funds in her account.",
+        "gold": "transfer_not_received_by_recipient",
+        "reference": "transfer_timing",
+        "candidate": "transfer_not_received_by_recipient",
+        "right": "candidate"
+      },
+      {
+        "id": "18a9dbe4ca603a2b",
+        "input": "How do I top up?",
+        "gold": "transfer_into_account",
+        "reference": "topping_up_by_card",
+        "candidate": "top_up_by_cash_or_cheque",
+        "right": "both wrong"
+      },
+      {
+        "id": "19eed3b2c9b9e023",
+        "input": "My card failed to work when I was shopping in a store",
+        "gold": "declined_card_payment",
+        "reference": "card_not_working",
+        "candidate": "declined_card_payment",
+        "right": "candidate"
+      },
+      {
+        "id": "1aeb86af68476c60",
+        "input": "I checked on google and the exchange rate you are using is really bad. Can you update it?",
+        "gold": "card_payment_wrong_exchange_rate",
+        "reference": "exchange_rate",
+        "candidate": "card_payment_wrong_exchange_rate",
+        "right": "candidate"
+      },
+      {
+        "id": "1c338254508e49f4",
+        "input": "Why does it still charge me even though I was unable to withdraw money from the ATM?",
+        "gold": "pending_cash_withdrawal",
+        "reference": "cash_withdrawal_charge",
+        "candidate": "declined_cash_withdrawal",
+        "right": "both wrong"
+      },
+      {
+        "id": "1c7189e277a9d8d5",
+        "input": "how much does a card cost and why do you charge me",
+        "gold": "order_physical_card",
+        "reference": "order_physical_card",
+        "candidate": "top_up_by_bank_transfer_charge",
+        "right": "reference"
+      },
+      {
+        "id": "1c7e7cc9c21e20c2",
+        "input": "What is the length of a transaction completion?",
+        "gold": "transfer_not_received_by_recipient",
+        "reference": "transfer_timing",
+        "candidate": "transfer_not_received_by_recipient",
+        "right": "candidate"
+      },
+      {
+        "id": "1e80f064510c7a68",
+        "input": "While I was drunk, I goofed my PIN number and your machine ate my card. How can I get it back?",
+        "gold": "pin_blocked",
+        "reference": "card_swallowed",
+        "candidate": "pin_blocked",
+        "right": "candidate"
+      },
+      {
+        "id": "20b4a1232b48bf1d",
+        "input": "I want this fee reversed from my account.",
+        "gold": "request_refund",
+        "reference": "extra_charge_on_statement",
+        "candidate": "terminate_account",
+        "right": "both wrong"
+      },
+      {
+        "id": "212bbb307a4a7fb2",
+        "input": "I entered the correct pin but I still couldnt get funds.",
+        "gold": "declined_cash_withdrawal",
+        "reference": "declined_cash_withdrawal",
+        "candidate": "pin_blocked",
+        "right": "reference"
+      },
+      {
+        "id": "228a483c96c7d89f",
+        "input": "I want to top up by card, what do you support?",
+        "gold": "supported_cards_and_currencies",
+        "reference": "topping_up_by_card",
+        "candidate": "supported_cards_and_currencies",
+        "right": "candidate"
+      },
+      {
+        "id": "2713025bba5a6c66",
+        "input": "I tried using my ATM card at your Notting Hill location today.  It did not work.  Am I doing something wrong?",
+        "gold": "declined_cash_withdrawal",
+        "reference": "atm_support",
+        "candidate": "declined_cash_withdrawal",
+        "right": "candidate"
+      },
+      {
+        "id": "27a37b55b12075bd",
+        "input": "Hi, during online shopping payment is getting declined yesterday and today as well. Please check the issue.",
+        "gold": "declined_transfer",
+        "reference": "declined_card_payment",
+        "candidate": "declined_transfer",
+        "right": "candidate"
+      },
+      {
+        "id": "27b1441b8a3a9a9e",
+        "input": "What will I need to verify my identity",
+        "gold": "verify_my_identity",
+        "reference": "verify_my_identity",
+        "candidate": "why_verify_identity",
+        "right": "reference"
+      },
+      {
+        "id": "2844b9c368ef9424",
+        "input": "Why was I charged a fee? I thought shopping was free?",
+        "gold": "card_payment_fee_charged",
+        "reference": "card_payment_fee_charged",
+        "candidate": "cash_withdrawal_charge",
+        "right": "reference"
+      },
+      {
+        "id": "28471eaafff658af",
+        "input": "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear.",
+        "gold": "pending_transfer",
+        "reference": "transfer_into_account",
+        "candidate": "pending_transfer",
+        "right": "candidate"
+      }
+    ]
+  },
+  "margin": 0.01,
+  "min_agreement": 0.95,
+  "n_boot": 1000,
+  "seed": 0,
+  "judge_model": null,
+  "judge_unparsed": null,
+  "inputs": {
+    "reference": "examples/banking77/frontier_sonnet_test.jsonl",
+    "candidate": "demo/work/preds/small_test.jsonl",
+    "gold": "demo/work/converted/splits/test.jsonl"
+  }
+}

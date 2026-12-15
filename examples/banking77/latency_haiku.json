@@ -1,0 +1,51 @@
+{
+  "model": "haiku",
+  "n": 6,
+  "api_ms_median": 574.5,
+  "api_ms_max": 1641,
+  "note": "duration_api_ms reported by claude -p for one message per call; includes Claude Code's own request context",
+  "samples": [
+    {
+      "api_ms": 743,
+      "ttft_ms": 779,
+      "wall_s": 2.05,
+      "cost_usd": 0.00157111,
+      "ok": true
+    },
+    {
+      "api_ms": 1641,
+      "ttft_ms": 1640,
+      "wall_s": 2.79,
+      "cost_usd": 0.00169961,
+      "ok": true
+    },
+    {
+      "api_ms": 553,
+      "ttft_ms": 583,
+      "wall_s": 1.92,
+      "cost_usd": 0.00157581,
+      "ok": true
+    },
+    {
+      "api_ms": 582,
+      "ttft_ms": 600,
+      "wall_s": 2.09,
+      "cost_usd": 0.00156771,
+      "ok": true
+    },
+    {
+      "api_ms": 567,
+      "ttft_ms": 609,
+      "wall_s": 2.6,
+      "cost_usd": 0.00156891,
+      "ok": true
+    },
+    {
+      "api_ms": 513,
+      "ttft_ms": 577,
+      "wall_s": 3.14,
+      "cost_usd": 0.0015653100000000003,
+      "ok": true
+    }
+  ]
+}

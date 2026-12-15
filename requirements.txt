@@ -1,0 +1,6 @@
+# ft-escape core
+numpy==2.5.3
+# demo only (the CPU "small model")
+scikit-learn==1.9.1
+# tests
+pytest==9.1.1

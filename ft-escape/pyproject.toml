@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ft-escape"
+version = "0.1.0"
+description = "Move an OpenAI fine-tune to a small open model: convert data, plan training, prove parity, fit a cascade."
+readme = "../README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+demo = ["scikit-learn>=1.4"]
+test = ["pytest>=8"]
+
+[project.scripts]
+ft-escape = "ft_escape.cli:main"
+
+[tool.setuptools]
+packages = ["ft_escape"]

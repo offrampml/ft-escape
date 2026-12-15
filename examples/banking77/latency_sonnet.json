@@ -1,0 +1,51 @@
+{
+  "model": "sonnet",
+  "n": 6,
+  "api_ms_median": 877.5,
+  "api_ms_max": 1981,
+  "note": "duration_api_ms reported by claude -p for one message per call; includes Claude Code's own request context",
+  "samples": [
+    {
+      "api_ms": 1981,
+      "ttft_ms": 2018,
+      "wall_s": 3.44,
+      "cost_usd": 0.0301131,
+      "ok": true
+    },
+    {
+      "api_ms": 861,
+      "ttft_ms": 879,
+      "wall_s": 1.95,
+      "cost_usd": 0.0300531,
+      "ok": true
+    },
+    {
+      "api_ms": 894,
+      "ttft_ms": 932,
+      "wall_s": 2.62,
+      "cost_usd": 0.0301471,
+      "ok": true
+    },
+    {
+      "api_ms": 1615,
+      "ttft_ms": 1701,
+      "wall_s": 3.55,
+      "cost_usd": 0.0300451,
+      "ok": true
+    },
+    {
+      "api_ms": 792,
+      "ttft_ms": 861,
+      "wall_s": 3.49,
+      "cost_usd": 0.0300691,
+      "ok": true
+    },
+    {
+      "api_ms": 837,
+      "ttft_ms": 882,
+      "wall_s": 2.43,
+      "cost_usd": 0.029997100000000002,
+      "ok": true
+    }
+  ]
+}
