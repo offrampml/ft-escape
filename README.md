@@ -87,4 +87,4 @@ ft-escape (repo root)/
 ```
 
 No secrets are needed for the demo. Frontier calls use the locally logged-in `claude` CLI; the generated vendor runbooks
-read `TOGETHER_API_KEY` / `FIREWORKS_API_KEY` from the environment (see `../.env.example`).
+read `TOGETHER_API_KEY` / `FIREWORKS_API_KEY` from the environment (see `.env.example`).
