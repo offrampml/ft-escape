@@ -77,6 +77,17 @@ Prediction files are JSONL: `{"id", "prediction", "confidence"?, "probs"?, "late
 cd ft-escape && python -m pytest -q      # 17 tests, ~1 s
 ```
 
+### Run the real LoRA on a GPU (Hugging Face Jobs)
+
+`demo/gpu/lora_job.py` runs the generated `train_lora.py` end to end on one GPU: it rebuilds the demo splits, trains the
+adapter with plain transformers + PEFT, writes ft-escape prediction files and scores test accuracy.
+
+```bash
+hf jobs uv run --flavor l4x1 --timeout 2h --secrets HF_TOKEN -e OUT_REPO=<you>/banking77-lora \
+    https://raw.githubusercontent.com/offrampml/ft-escape/main/demo/gpu/lora_job.py
+```
+Set `DRY_RUN=1` to test the data steps on a CPU machine.
+
 ## Layout
 
 ```
